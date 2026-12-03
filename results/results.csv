@@ -1,0 +1,13 @@
+Category,Metric,Year,Value,Unit
+Random Forest,Overall Accuracy,2014,0.936731,ratio
+Random Forest,Overall Accuracy,2024,0.925264,ratio
+Random Forest,Kappa,2014,0.873492,score
+Random Forest,Kappa,2024,0.850210,score
+Random Forest,Built-up Area,2014,101.2421,km2
+Random Forest,Built-up Area,2024,103.8793,km2
+Random Forest,LCR,2014-2024,0.002571,rate
+Random Forest,PGR,2014-2024,0.010900,rate
+Random Forest,LCRPGR,2014-2024,0.235924,ratio
+GHSL,Interpolated Built-up Surface,2014,32.5365,km2
+GHSL,Interpolated Built-up Surface,2024,36.3022,km2
+GHSL,LCRPGR,2014-2024,1.004761,ratio
