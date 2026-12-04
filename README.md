@@ -118,7 +118,7 @@ Faculté des Sciences de Rabat – Université Mohammed V, Morocco
 ## Urban Classification Maps
 
 ### Built-up Area — 2014
-![Built-up classification 2014](figures/BuiltUp_RF_2014 (1).png)
+![Built-up classification 2014](figures/BuiltUp_RF_2014%20(1).png)
 
 ### Built-up Area — 2024
-![Built-up classification 2024](figures/BuiltUp_RF_2024 (1).png)
+![Built-up classification 2024](figures/BuiltUp_RF_2024%20(1).png)
